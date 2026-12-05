@@ -1,6 +1,6 @@
 # Hi, I'm Charles Bell 👋
 
-**Enterprise Agile & AI coach · SAFe SPC · founder of SeaBryd Inc. · host of *Live from the Build***
+**Enterprise Agile & AI coach · SAFe SPC · host of *Live from the Build***
 
 I help organizations deliver with agility, and I'm now doing the same for AI: I build and run **a team of 40+ Grok Bots** that handle my job search, finances and records, inbox, content, and home-lab operations. Then I record the work as I do it, so you can see how real agentic delivery gets done, including the parts that break.
 
