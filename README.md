@@ -13,6 +13,13 @@ I help organizations deliver with agility, and I'm now doing the same for AI: I 
 | 🧰 **[agent-skills](https://github.com/LiveAtTheBuild/agent-skills)** | Reusable SKILL.md playbooks: chart style, experiment analysis, anomaly investigation, routine audits |
 | 📈 **[daily-value-chart](https://github.com/LiveAtTheBuild/daily-value-chart)** | One headline plus one honest chart from a daily series, built to run unattended |
 
+## Apps
+| | |
+|---|---|
+| ⚓ **[helmsman](https://github.com/LiveAtTheBuild/helmsman)** | Place and serve local llama.cpp and remote LLM workers under a placement policy, with an operator console |
+| 🧭 **[product-fabric](https://github.com/LiveAtTheBuild/product-fabric)** | A Postgres source of truth for agentic product work: personas, journeys, and values, with a React board |
+| 📝 **[market-me](https://github.com/LiveAtTheBuild/market-me)** | A Grok-backed guide for resume and LinkedIn drafts that refuses to invent experience |
+
 ## Live from the Build
 Narrated screen recordings of agentic AI delivery, from early experiments to production scale.
 
